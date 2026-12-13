@@ -55,6 +55,12 @@ Created and maintained by:
 
 ## 🔗 Links
 
-Discord: Coming Soon
+Discord: https://discord.gg/R2j8YfY5Gb
 
-GitHub: This 
+GitHub: This Repository
+
+Website: Coming Soon
+
+---
+
+Made with ❤️ by the Scripto Team.
